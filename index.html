@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Loop Coffee by Hamza — an unofficial concept website for Loop Coffee Co. Karachi." />
+  <meta name="theme-color" content="#f4a261" />
+  <title>Loop Coffee by Hamza — Karachi</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Loop Coffee home">
+      <span class="brand-mark">∞</span>
+      <span class="brand-name">LOOP</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span>
+      <span class="sr-only">Open menu</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#menu">Menu</a>
+      <a href="#locations">Locations</a>
+      <a href="#story">Story</a>
+      <a class="nav-cta" href="https://www.instagram.com/drinkloop.co/" target="_blank" rel="noreferrer">Instagram ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Specialty coffee · Karachi</p>
+        <h1 id="hero-title">Get in<br><em>the Loop.</em></h1>
+        <p class="hero-text">Coffee that feels premium without feeling precious. Bold flavours, playful energy, and a spot close to your side of the city.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#menu">Explore the menu</a>
+          <a class="button button-ghost" href="#locations">Find a Loop</a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" aria-label="Animated iced coffee illustration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="coffee-card">
+          <div class="cup-lid"></div>
+          <div class="cup">
+            <div class="coffee-fill"></div>
+            <div class="ice ice-one"></div>
+            <div class="ice ice-two"></div>
+            <div class="ice ice-three"></div>
+            <span class="cup-logo">∞</span>
+          </div>
+          <div class="straw"></div>
+        </div>
+        <span class="art-note note-one">LOOPY LATTE</span>
+        <span class="art-note note-two">KARACHI, PAKISTAN</span>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>COFFEE · MATCHA · ICED TEA · HOT CHOCOLATE · KARACHI · STAY IN THE LOOP · </span>
+          <span>COFFEE · MATCHA · ICED TEA · HOT CHOCOLATE · KARACHI · STAY IN THE LOOP · </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow">Made for repeat orders</p>
+          <h2 id="menu-title">Pick your mood.</h2>
+        </div>
+        <p>A focused showcase of drinks publicly associated with Loop. Prices are indicative and may vary by branch.</p>
+      </div>
+
+      <div class="filter-row reveal" role="group" aria-label="Filter menu">
+        <button class="filter is-active" data-filter="all">All</button>
+        <button class="filter" data-filter="coffee">Coffee</button>
+        <button class="filter" data-filter="matcha">Matcha</button>
+        <button class="filter" data-filter="other">No coffee</button>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card reveal" data-category="coffee">
+          <span class="menu-index">01</span>
+          <div class="menu-orb orb-caramel" aria-hidden="true"><span>∞</span></div>
+          <div class="menu-copy">
+            <div><h3>Loopy Latte</h3><p>The signature pick: creamy, balanced, and built to be your default order.</p></div>
+            <strong>from Rs 380</strong>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="coffee">
+          <span class="menu-index">02</span>
+          <div class="menu-orb orb-popcorn" aria-hidden="true"><span>POP</span></div>
+          <div class="menu-copy">
+            <div><h3>Caramel Popcorn</h3><p>Sweet, salty, buttery energy wrapped around a smooth coffee base.</p></div>
+            <strong>around Rs 500</strong>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="coffee">
+          <span class="menu-index">03</span>
+          <div class="menu-orb orb-mocha" aria-hidden="true"><span>M</span></div>
+          <div class="menu-copy">
+            <div><h3>Mad Mocha</h3><p>Chocolate-forward, coffee-led, and made for late-night runs.</p></div>
+            <strong>from Rs 420</strong>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="matcha">
+          <span class="menu-index">04</span>
+          <div class="menu-orb orb-matcha" aria-hidden="true"><span>抹</span></div>
+          <div class="menu-copy">
+            <div><h3>Iced Matcha</h3><p>Plain, vanilla, strawberry, coconut, or the Loopy variation.</p></div>
+            <strong>ask in store</strong>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="other">
+          <span class="menu-index">05</span>
+          <div class="menu-orb orb-tea" aria-hidden="true"><span>TEA</span></div>
+          <div class="menu-copy">
+            <div><h3>Fruit Iced Tea</h3><p>Peach, passion fruit, or red berries for a bright, refreshing reset.</p></div>
+            <strong>ask in store</strong>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-category="other">
+          <span class="menu-index">06</span>
+          <div class="menu-orb orb-choc" aria-hidden="true"><span>CHO</span></div>
+          <div class="menu-copy">
+            <div><h3>Hot Chocolate</h3><p>Belgian or Nutella-inspired comfort for Karachi’s cooler nights.</p></div>
+            <strong>ask in store</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="locations-section section" id="locations" aria-labelledby="locations-title">
+      <div class="section-heading light reveal">
+        <div>
+          <p class="eyebrow">Karachi, you’re in</p>
+          <h2 id="locations-title">Find your Loop.</h2>
+        </div>
+        <p>Choose a live branch to update the map, or open directions directly in Google Maps.</p>
+      </div>
+
+      <div class="locations-layout">
+        <div class="location-list reveal">
+          <button class="location-card is-active" data-map="Loop Coffee Bukhari Karachi" data-directions="https://www.google.com/maps/search/?api=1&query=Loop+Coffee+Bukhari+Karachi">
+            <span class="status live">Live</span>
+            <span><strong>Bukhari</strong><small>DHA, Karachi</small></span>
+            <span class="location-arrow">↗</span>
+          </button>
+
+          <button class="location-card" data-map="Loop Coffee Phase 8 DHA Karachi" data-directions="https://www.google.com/maps/search/?api=1&query=Loop+Coffee+Phase+8+DHA+Karachi">
+            <span class="status live">Live</span>
+            <span><strong>Phase 8</strong><small>DHA, Karachi</small></span>
+            <span class="location-arrow">↗</span>
+          </button>
+
+          <button class="location-card" data-map="24.9406,67.0499" data-directions="https://www.google.com/maps/dir/?api=1&destination=24.9406,67.0499">
+            <span class="status live">Live</span>
+            <span><strong>NN 5 Star</strong><small>North Nazimabad</small></span>
+            <span class="location-arrow">↗</span>
+          </button>
+
+          <button class="location-card" data-map="Loop Coffee NN Spar Karachi" data-directions="https://www.google.com/maps/search/?api=1&query=Loop+Coffee+NN+Spar+Karachi">
+            <span class="status live">Live</span>
+            <span><strong>NN Spar</strong><small>North Nazimabad</small></span>
+            <span class="location-arrow">↗</span>
+          </button>
+
+          <div class="coming-soon">
+            <p>On the way</p>
+            <div class="coming-tags">
+              <span>Johar</span><span>Badar</span><span>BTK</span><span>Malir</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-shell reveal">
+          <iframe id="branch-map" title="Loop Coffee branch map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Loop%20Coffee%20Bukhari%20Karachi&output=embed"></iframe>
+          <div class="map-overlay">
+            <span id="map-label">Bukhari · DHA, Karachi</span>
+            <a id="directions-link" href="https://www.google.com/maps/search/?api=1&query=Loop+Coffee+Bukhari+Karachi" target="_blank" rel="noreferrer">Open directions ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section section" id="story" aria-labelledby="story-title">
+      <div class="story-loop" aria-hidden="true">∞</div>
+      <div class="story-copy reveal">
+        <p class="eyebrow">The idea</p>
+        <h2 id="story-title">A coffee brand shaped by Karachi’s creative culture.</h2>
+        <p>Loop Coffee Co. is publicly associated with creator and filmmaker Irfan Junejo. The brand’s online identity centres on specialty coffee, accessible pricing, modern spaces, and a fast-growing Karachi footprint.</p>
+        <a class="text-link" href="https://www.instagram.com/drinkloop.co/" target="_blank" rel="noreferrer">Follow the official updates ↗</a>
+      </div>
+      <aside class="story-card reveal">
+        <p>Something good is</p>
+        <strong>BREWING.</strong>
+        <span>∞</span>
+      </aside>
+    </section>
+
+    <section class="cta-section">
+      <p>Karachi runs on chai.</p>
+      <h2>Sometimes, it loops back to coffee.</h2>
+      <a class="button button-light" href="#locations">Get directions</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">∞</span><span class="brand-name">LOOP</span></a>
+    <p>Designed and built by Hamza. Unofficial fan-made concept; not affiliated with Loop Coffee Co. or Irfan Junejo.</p>
+    <div class="footer-links">
+      <a href="https://www.drinkloop.co/" target="_blank" rel="noreferrer">Official site ↗</a>
+      <a href="https://www.instagram.com/drinkloop.co/" target="_blank" rel="noreferrer">Instagram ↗</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
